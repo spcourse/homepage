@@ -11,7 +11,7 @@ Build your own homepage in HTML!
 How to:
 
 - write HTML tags to structure a page
-- use CSS and SCSS to style a page
+- use CSS to style a page
 
 ## Getting Started
 
